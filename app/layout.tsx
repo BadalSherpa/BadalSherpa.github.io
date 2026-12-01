@@ -22,13 +22,13 @@ const display = Newsreader({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://badalsherpa.github.io"),
-  title: "Badal Sherpa — Lead Software Engineer",
+  title: "Badal Sherpa — Senior Software Engineer (Frontend)",
   description:
-    "Badal Sherpa is a Lead Software Engineer in Gurugram building fast, accessible, scalable products with React.js, Next.js, TypeScript and Node.js.",
-  keywords: ["Badal Sherpa", "Lead Software Engineer", "React", "Next.js", "TypeScript", "Frontend", "Portfolio"],
+    "Badal Sherpa is a senior frontend engineer in Gurugram building fast, accessible, scalable products with React.js, Next.js, TypeScript and Node.js.",
+  keywords: ["Badal Sherpa", "Senior Software Engineer", "Frontend Engineer", "React", "Next.js", "TypeScript", "Frontend", "Portfolio"],
   authors: [{ name: "Badal Sherpa" }],
   openGraph: {
-    title: "Badal Sherpa — Lead Software Engineer",
+    title: "Badal Sherpa — Senior Software Engineer (Frontend)",
     description: "React.js · Next.js · TypeScript · Node.js. Building calm, fast interfaces for complex products.",
     url: "https://badalsherpa.github.io",
     siteName: "Badal Sherpa",

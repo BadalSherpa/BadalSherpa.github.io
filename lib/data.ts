@@ -5,7 +5,7 @@ export const profile = {
   name: "Badal Sherpa",
   firstName: "Badal",
   lastName: "Sherpa",
-  role: "Lead Software Engineer",
+  role: "Senior Software Engineer (Frontend)",
   tagline: "React.js · Next.js · TypeScript · JavaScript · Node.js",
   location: "Gurugram, India",
   hometown: "Sukhia Pokhri, Darjeeling",
@@ -13,13 +13,14 @@ export const profile = {
   resume: "/Badal_Sherpa_Resume.pdf",
   photo: "/images/badal-sherpa-2026.jpg",
   summary:
-    "Lead Software Engineer with 6+ years building React, Next.js and Node.js products for enterprise insurance (HUB International) and fintech (Paytm) — strong in TypeScript, Next.js rendering (SSR, SSG, ISR, React Server Components, streaming), component libraries, Core Web Vitals, SEO, accessibility and testing, with Node.js/Express BFF layers over REST and GraphQL APIs.",
+    "Senior frontend engineer with 6+ years building React and Next.js products for enterprise insurance (HUB International) and fintech (Paytm) — strong in TypeScript, Next.js rendering (SSR, SSG, ISR, React Server Components), component libraries, Core Web Vitals, SEO, accessibility and testing, and builds full-stack products independently with Next.js Server Actions, Route Handlers, PostgreSQL and Prisma.",
   about:
-    "I lead delivery for enterprise products. I led the migration of a legacy Angular app to React, built Next.js / headless Sitecore SXA experiences used by 2,000+ clients across Canada, and was promoted from Senior to Lead in Jan 2026, leading a team of 3 engineers through code reviews, sprint planning and delivery. I use agentic AI coding tools like Claude Code, Copilot and Cursor to ship faster without compromising quality.",
+    "I build React and Next.js products end to end. At Virtusa I was promoted from Senior to Lead in Jan 2026, guiding frontend delivery in a 9-member squad and mentoring two developers; I led the migration of a legacy Angular app to React and built Next.js / headless Sitecore SXA experiences used by 2,000+ clients across Canada. On my own I built a multi-tenant SaaS with two-factor login and role-based access. I use agentic AI coding tools like Claude Code, Copilot and Cursor to ship faster without compromising quality.",
   roles: [
-    "Lead Software Engineer",
+    "Senior Frontend Engineer",
     "React & Next.js Specialist",
     "SSR · SSG · ISR · Server Components",
+    "Full-stack with Next.js & Prisma",
     "Performance Optimizer",
     "Mentor & Code Reviewer",
   ],
@@ -59,7 +60,7 @@ export type Experience = {
 export const experience: Experience[] = [
   {
     company: "Virtusa",
-    role: "Lead Software Engineer",
+    role: "Senior → Lead Software Engineer",
     progression: "Lead (Jan 2026 – Oct 2026) · Senior (Jul 2022 – Dec 2025)",
     period: "Jul 2022 — Oct 2026",
     location: "Gurugram",
@@ -68,12 +69,12 @@ export const experience: Experience[] = [
         client: "HUB International",
         product: "Enterprise web ecosystem",
         points: [
-          "Led delivery for hubinternational.com and 3 subsidiary portals serving 10K+ monthly visitors; owned sprint goals for a team of 3 engineers alongside QA and backend developers.",
+          "Delivered frontend for hubinternational.com and 3 subsidiary portals serving 10K+ monthly visitors, in a 9-member squad (3 frontend, 4 backend, 2 QA); from Jan 2026 owned frontend sprint planning and code reviews.",
           "Led the migration of HUB's legacy Angular signature web app to React, cutting page load time by 80% and reducing build time.",
           "Built the complete live frontend for Western Growers, turning complex designs into 10 reusable headless Sitecore SXA + React components.",
           "Raised Lighthouse performance scores from 79 to 95+ through code-splitting, lazy loading and removing redundant API calls, improving Core Web Vitals and SEO.",
           "Built a reusable component set with consistent loading, error and validation states, reused across 5 modules with 80%+ Jest + React Testing Library coverage.",
-          "Mentored 3 junior developers through code reviews and pairing; defined API contracts with backend teams for reliable data hydration.",
+          "Mentored 2 frontend developers through code reviews and pairing, and worked with QA on test scenarios and edge cases; agreed API contracts with backend developers for reliable data hydration.",
           "Introduced AI coding tools (Copilot, Cursor, Claude Code agentic workflows) into the team to speed up component delivery and reduce boilerplate.",
           "Owned features end to end, from development and testing through deployment and post-release support.",
         ],
@@ -84,7 +85,6 @@ export const experience: Experience[] = [
   {
     company: "Techlious Network",
     role: "Software Engineer · Frontend",
-    progression: "Remote, alongside B.Tech",
     period: "Jan 2020 — Jun 2022",
     location: "Remote",
     engagements: [
@@ -132,11 +132,21 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    title: "Yatri Adventure",
-    kicker: "Freelance client project · Sole developer",
+    title: "Coding Humans SaaS",
+    kicker: "Own product · Built solo",
     description:
-      "A travel-agency platform delivered single-handedly for the client, from requirements to deployment — Prisma/PostgreSQL schema for dynamic travel packages, SEO-friendly slug pages served with SSR, SSG and ISR via React Server Components and streaming, a REST BFF layer and an admin dashboard.",
-    tags: ["Next.js App Router", "Server Components", "TypeScript", "Neon Postgres", "Prisma", "Tailwind"],
+      "A multi-tenant SaaS in one Next.js codebase: a QR digital-menu product for restaurants, a customer portal and an admin back office with CRM, invoicing, payments and e-sign agreements (about 54 pages, 46 data models). Layered auth — two-factor login for staff, passwordless email codes for customers, per-workspace role permissions, plan entitlements and an audit log — plus a plug-in ProductModule architecture and 29 Vitest test files.",
+    tags: ["Next.js 15", "Server Actions", "Better Auth", "Prisma", "Neon Postgres", "Vitest"],
+    href: "https://codinghumans.in",
+    linkLabel: "codinghumans.in",
+    year: "2026",
+  },
+  {
+    title: "Yatri Adventure",
+    kicker: "Travel booking platform · Built end to end",
+    description:
+      "Public website (9 routes) and an admin CRM (8 modules) for packages, departures, bookings, enquiries, customers and site content on 13 Prisma models. Fast, crawlable package pages with static generation, ISR and on-demand revalidation, plus JSON-LD and a sitemap; admin and APIs secured with Auth.js, role checks in the proxy and every handler, Zod validation and database-backed rate limiting.",
+    tags: ["Next.js 16", "React 19", "Auth.js", "Prisma", "Neon Postgres", "Zod"],
     href: "https://yatriadventure.in",
     linkLabel: "yatriadventure.in",
     year: "2026",
@@ -163,7 +173,7 @@ export const projects: Project[] = [
     title: "hubinternational.com",
     kicker: "Flagship + subsidiary portals",
     description:
-      "Led frontend delivery for HUB's flagship site and 3 subsidiary portals serving 10K+ monthly visitors — Sitecore SXA components used by 2,000+ clients across Canada, with Lighthouse scores raised from 79 to 95+.",
+      "Delivered frontend for HUB's flagship site and 3 subsidiary portals serving 10K+ monthly visitors — Sitecore SXA components used by 2,000+ clients across Canada, with Lighthouse scores raised from 79 to 95+.",
     tags: ["Sitecore SXA", "Core Web Vitals", "Jest", "RTL"],
     href: "https://www.hubinternational.com",
     linkLabel: "hubinternational.com",
@@ -212,24 +222,24 @@ export const skillGroups = [
     items: ["React.js", "Next.js (App Router)", "React Server Components", "React Native", "TypeScript", "JavaScript (ES6+)", "HTML5", "CSS3 / SCSS", "Tailwind CSS", "Material UI", "Chakra UI", "Ant Design", "Bootstrap"],
   },
   {
-    title: "Backend & Data",
+    title: "Backend, Data & Security",
     icon: "◇",
-    items: ["Node.js", "Express.js", "BFF layers", "REST APIs", "GraphQL", "PostgreSQL", "Prisma ORM", "MongoDB"],
+    items: ["Node.js", "Express.js", "Next.js Route Handlers & Server Actions", "REST APIs", "GraphQL", "PostgreSQL", "Prisma ORM", "MongoDB", "Auth.js", "Better Auth (TOTP 2FA, email OTP)", "JWT sessions", "Role-based access control", "Rate limiting", "CSP headers"],
   },
   {
     title: "State & Architecture",
     icon: "❖",
-    items: ["Redux Toolkit", "Zustand", "Context API", "Axios interceptors", "SPA / SSR / SSG / ISR", "Streaming", "Component design systems", "Frontend system design", "Sitecore SXA (headless)", "Headless CMS-driven UI"],
+    items: ["Redux Toolkit", "Zustand", "Context API", "Axios interceptors", "SPA / SSR / SSG / ISR", "Server Actions", "Zod validation", "Modular full-stack Next.js apps", "Component design systems", "Frontend system design", "Sitecore SXA (headless)", "Headless CMS-driven UI"],
   },
   {
     title: "Performance & Quality",
     icon: "✦",
-    items: ["Core Web Vitals", "SEO", "Code-splitting", "Lazy loading", "Debouncing / throttling", "WCAG accessibility", "Jest", "React Testing Library", "SonarQube quality gates"],
+    items: ["Core Web Vitals", "SEO", "Code-splitting", "Lazy loading", "Debouncing / throttling", "WCAG accessibility", "Unit & integration testing", "Jest", "React Testing Library", "Vitest", "SonarQube quality gates"],
   },
   {
     title: "DevOps & Tools",
     icon: "⬡",
-    items: ["Git (GitHub / Bitbucket)", "Jenkins CI/CD", "AWS S3 / Amplify", "JIRA", "Postman", "Figma"],
+    items: ["Git (GitHub / Bitbucket)", "Jenkins CI/CD", "GitHub Actions", "Vercel", "AWS S3 / Amplify", "JIRA", "Postman", "Figma"],
   },
   {
     title: "AI-Assisted Development",

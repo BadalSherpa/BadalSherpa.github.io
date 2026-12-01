@@ -30,11 +30,23 @@ ls -t resume/*.pdf                 # newest first (local mtime)
 - If they gave **no file but described changes** ("add X to my resume"), update the site
   content only and tell them the PDF still needs updating.
 
-## 2. Pick old vs new
+## 2. Pick old vs new, then delete the old PDFs
+
+`resume/` holds **only one PDF: the latest resume.** Badal asked (2026-12-01) that
+older resumes be deleted whenever a new one is added.
 
 - **New** = the file the user just added in `resume/`.
-- **Old** = the PDF the site last deployed: `git show HEAD:<path>` of the newest committed
+- **Old** = the PDF the site last deployed: `git show HEAD:<path>` of the committed
   PDF in `resume/` (or the same file's HEAD version if they overwrote it in place).
+- Do the text diff (step 3) first, reading the old file from git. Then remove every
+  other PDF so only the new one remains:
+
+```bash
+git rm -q resume/<old file>.pdf    # repeat for each old PDF; README.md stays
+ls resume/                         # expect: <new file>.pdf, README.md
+```
+
+They stay recoverable from git history, so this needs no extra confirmation.
 
 ## 3. Diff old vs new resume text
 
@@ -42,7 +54,7 @@ Extract both and compare so you only change what actually changed:
 
 ```bash
 SCRATCH="<scratchpad dir>"
-git show "HEAD:resume/<old file>.pdf" > "$SCRATCH/old.pdf"
+git show "HEAD:resume/<old file>.pdf" > "$SCRATCH/old.pdf"   # works even after git rm
 pdftotext -layout "$SCRATCH/old.pdf" "$SCRATCH/old.txt"
 pdftotext -layout "resume/<new file>.pdf" "$SCRATCH/new.txt"
 diff "$SCRATCH/old.txt" "$SCRATCH/new.txt"
