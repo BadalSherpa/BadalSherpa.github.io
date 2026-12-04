@@ -104,7 +104,7 @@ export const experience: Experience[] = [
         product: "Logistics Platform",
         period: "Dec 2020 – Aug 2021",
         points: [
-          "Built a logistics web dashboard and a React Native driver app tracking delivery fleets for clients including Flipkart, Amazon and Coca-Cola, with Google Maps live tracking.",
+          "Built a logistics web dashboard and a React Native driver app for tracking enterprise delivery fleets, with Google Maps live tracking.",
           "Built a JSON-driven form builder letting enterprise clients generate custom inspection reports (Redux, Chakra UI).",
         ],
       },
@@ -191,7 +191,7 @@ export const projects: Project[] = [
     title: "Fleet Logistics Suite",
     kicker: "Invictus Survival Science",
     description:
-      "Web dashboard plus a React Native driver app tracking delivery fleets for Flipkart, Amazon and Coca-Cola with live Google Maps telemetry and a JSON-driven form builder.",
+      "Web dashboard plus a React Native driver app for tracking enterprise delivery fleets, with live Google Maps tracking and a JSON-driven form builder.",
     tags: ["React Native", "Redux", "Google Maps", "Chakra UI"],
     year: "2020 — 21",
   },
