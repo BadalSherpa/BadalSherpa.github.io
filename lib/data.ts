@@ -61,8 +61,8 @@ export const experience: Experience[] = [
   {
     company: "Virtusa",
     role: "Senior → Lead Software Engineer",
-    progression: "Lead (Jan 2026 – Oct 2026) · Senior (Jul 2022 – Dec 2025)",
-    period: "Jul 2022 — Oct 2026",
+    progression: "Lead (Jan 2026 – Oct 2026) · Senior (Jun 2022 – Dec 2025)",
+    period: "Jun 2022 — Oct 2026",
     location: "Gurugram",
     engagements: [
       {
